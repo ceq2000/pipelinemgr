@@ -2,6 +2,8 @@
 
 **A lightweight B2B sales pipeline manager, built for a startup to replace spreadsheet deal tracking.**
 
+**Live demo: [pipelinemgr-ptbq.vercel.app](https://pipelinemgr-ptbq.vercel.app/)** (no login; fictional data, edits stay in your browser)
+
 ![PipelineMgr overview](docs/overview.png)
 
 > This repository is a white-labeled case study. The client's name, branding and data have been removed, and every company, person and figure in the app is fictional.
